@@ -1,2 +1,2 @@
 Welcome to the MPDClientPI32LCD wiki!
-[[images/setup.jpg]]
+[[blob/master/images/setup.jpg]]
