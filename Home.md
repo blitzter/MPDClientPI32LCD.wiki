@@ -12,3 +12,11 @@
 * Header/Footer bars are Tkinter Label
 * Center is Canvas
 [[images/player.jpg]]
+
+### Main Menu
+* Options to view Queue and Delete Songs (Clear playlist as a separate option)
+* Options to view/save/delete and play Playlists
+* Option to search library by artists, albums and genres
+* Setup options to Rescan library
+* Options to change Random, Single, Consume and Repeat from Main Menu.
+[[images/menu.jpg]]
